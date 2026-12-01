@@ -1,2 +1,6 @@
+# Python cache
+solutions/.ipynb_checkpoints
+solutions/__pycache__
+
 # Puzzle inputs
 inputs/*
