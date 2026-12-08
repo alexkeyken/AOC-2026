@@ -12,4 +12,5 @@ def timer(fn):
     return wrapper
 
 def load_input(day: int) -> str:
-    return Path(f"../inputs/{day:02d}_input.txt").read_text().strip()
+    input_path = Path(__file__).resolve().parent.parent / "inputs" / f"{day:02d}_input.txt"
+    return input_path.read_text().strip()
