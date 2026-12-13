@@ -1,5 +1,5 @@
 """
---- Day 7: Lava Flows ---
+--- Day 8: Word Pass ---
 
 Time complexity is O(N * log log P), where N is the length of the password and P its starting position.
 This is because the exponent of starting position P is halved approx log P times during the backwards search,
